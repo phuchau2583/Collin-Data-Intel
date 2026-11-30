@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-11-29T16:33:18Z",
+  "fetched_at": "2026-11-30T20:34:09Z",
   "source": "Collin County Clerk Official Public Records + County Foreclosure Notices + CollinCAD parcel data",
-  "date_range": "2026-11-22 to 2026-11-29",
-  "total": 36,
-  "with_address": 21,
+  "date_range": "2026-11-23 to 2026-11-30",
+  "total": 39,
+  "with_address": 23,
   "records": [
     {
       "doc_num": "2026000154218",
@@ -557,6 +557,56 @@
       "score": 60
     },
     {
+      "doc_num": "2026000155377",
+      "doc_type": "ABSTRACT OF JUDGMENT",
+      "filed": "2026-11-30",
+      "cat": "judgment",
+      "cat_label": "Abstract of Judgment",
+      "owner": "BAKER AMANDA P",
+      "grantee": "SYNCHRONY BANK",
+      "amount": null,
+      "legal": "N/A",
+      "prop_address": "2033 HILLCREST CT",
+      "prop_city": "MCKINNEY",
+      "prop_state": "TX",
+      "prop_zip": "75072",
+      "mail_address": "MICHAEL TALLEY, 2033 HILLCREST CT",
+      "mail_city": "MCKINNEY",
+      "mail_state": "TX",
+      "mail_zip": "75072-4011",
+      "clerk_url": "https://collin.tx.publicsearch.us/doc/335102547",
+      "flags": [
+        "Judgment lien",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "2026000155446",
+      "doc_type": "ABSTRACT OF JUDGMENT",
+      "filed": "2026-11-30",
+      "cat": "judgment",
+      "cat_label": "Abstract of Judgment",
+      "owner": "MITCHELL ANTHONY",
+      "grantee": "JPMORGAN CHASE BANK NA",
+      "amount": null,
+      "legal": "N/A",
+      "prop_address": "10312 PAUL REVERE WAY",
+      "prop_city": "MCKINNEY",
+      "prop_state": "TX",
+      "prop_zip": "75072",
+      "mail_address": "10312 PAUL REVERE WAY",
+      "mail_city": "MCKINNEY",
+      "mail_state": "TX",
+      "mail_zip": "75072-5628",
+      "clerk_url": "https://collin.tx.publicsearch.us/doc/335104514",
+      "flags": [
+        "Judgment lien",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
       "doc_num": "2026000153461",
       "doc_type": "ABSTRACT OF JUDGMENT",
       "filed": "2026-11-23",
@@ -900,6 +950,31 @@
       "mail_state": "",
       "mail_zip": "",
       "clerk_url": "https://collin.tx.publicsearch.us/doc/335083552",
+      "flags": [
+        "Judgment lien",
+        "New this week"
+      ],
+      "score": 55
+    },
+    {
+      "doc_num": "2026000155089",
+      "doc_type": "ABSTRACT OF JUDGMENT",
+      "filed": "2026-11-30",
+      "cat": "judgment",
+      "cat_label": "Abstract of Judgment",
+      "owner": "CARPENTER JACOB",
+      "grantee": "CAVALRY SPV I LLC",
+      "amount": null,
+      "legal": "N/A",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "clerk_url": "https://collin.tx.publicsearch.us/doc/335096514",
       "flags": [
         "Judgment lien",
         "New this week"
