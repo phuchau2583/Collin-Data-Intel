@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-04T16:22:16Z",
+  "fetched_at": "2026-12-05T16:51:14Z",
   "source": "Collin County Clerk Official Public Records + County Foreclosure Notices + CollinCAD parcel data",
-  "date_range": "2026-11-27 to 2026-12-04",
+  "date_range": "2026-11-28 to 2026-12-05",
   "total": 72,
   "with_address": 44,
   "records": [
@@ -141,8 +141,8 @@
       "filed": "2026-12-04",
       "cat": "judgment",
       "cat_label": "Abstract of Judgment",
-      "owner": "Texas Star Ready Mix, LLC",
-      "grantee": "Fifth Third Bank, NA",
+      "owner": "TEXAS STAR READY MIX LLC",
+      "grantee": "FIFTH THIRD BANK",
       "amount": null,
       "legal": "N/A",
       "prop_address": "",
