@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-27T14:38:24Z",
+  "fetched_at": "2026-12-28T17:54:36Z",
   "source": "Collin County Clerk Official Public Records + County Foreclosure Notices + CollinCAD parcel data",
-  "date_range": "2026-12-20 to 2026-12-27",
-  "total": 11,
-  "with_address": 11,
+  "date_range": "2026-12-21 to 2026-12-28",
+  "total": 13,
+  "with_address": 13,
   "records": [
     {
       "doc_num": "",
@@ -274,6 +274,56 @@
       "mail_city": "ANNA",
       "mail_state": "TX",
       "mail_zip": "75409-1566",
+      "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "",
+      "doc_type": "Notice of Foreclosure Sale",
+      "filed": "2026-12-28",
+      "cat": "foreclosure",
+      "cat_label": "Notice of Foreclosure Sale",
+      "owner": "DEVINEY WILLIS M & VANESSA G",
+      "grantee": "",
+      "amount": null,
+      "legal": "Sale date: 02/02/2027 · Residential Single Family (A1)",
+      "prop_address": "2200 EUTAW SPGS",
+      "prop_city": "MCKINNEY",
+      "prop_state": "TX",
+      "prop_zip": "75070",
+      "mail_address": "2200 EUTAW SPGS",
+      "mail_city": "MCKINNEY",
+      "mail_state": "TX",
+      "mail_zip": "75070-4567",
+      "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "",
+      "doc_type": "Notice of Foreclosure Sale",
+      "filed": "2026-12-28",
+      "cat": "foreclosure",
+      "cat_label": "Notice of Foreclosure Sale",
+      "owner": "FAN NANNAN SARAH",
+      "grantee": "",
+      "amount": null,
+      "legal": "Sale date: 02/02/2027 · Residential Single Family (A1)",
+      "prop_address": "5512 ROLAND DR",
+      "prop_city": "PLANO",
+      "prop_state": "TX",
+      "prop_zip": "75093",
+      "mail_address": "5512 ROLAND DR",
+      "mail_city": "PLANO",
+      "mail_state": "TX",
+      "mail_zip": "75093-7625",
       "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
       "flags": [
         "Pre-foreclosure",
