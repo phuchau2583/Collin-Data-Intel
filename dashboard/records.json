@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-31T15:29:04Z",
+  "fetched_at": "2027-01-01T15:59:50Z",
   "source": "Collin County Clerk Official Public Records + County Foreclosure Notices + CollinCAD parcel data",
-  "date_range": "2026-12-24 to 2026-12-31",
-  "total": 24,
-  "with_address": 24,
+  "date_range": "2026-12-25 to 2027-01-01",
+  "total": 26,
+  "with_address": 26,
   "records": [
     {
       "doc_num": "",
@@ -563,6 +563,31 @@
       "filed": "2026-12-31",
       "cat": "foreclosure",
       "cat_label": "Notice of Foreclosure Sale",
+      "owner": "HALE LOYD & JIN JUN",
+      "grantee": "",
+      "amount": null,
+      "legal": "Sale date: 03/02/2027 · Residential Single Family (A1)",
+      "prop_address": "1041 CLIFF CREEK DR",
+      "prop_city": "PROSPER",
+      "prop_state": "TX",
+      "prop_zip": "75078",
+      "mail_address": "1041 CLIFF CREEK DR",
+      "mail_city": "PROSPER",
+      "mail_state": "TX",
+      "mail_zip": "75078-9021",
+      "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "",
+      "doc_type": "Notice of Foreclosure Sale",
+      "filed": "2026-12-31",
+      "cat": "foreclosure",
+      "cat_label": "Notice of Foreclosure Sale",
       "owner": "GIBSON CLYDE",
       "grantee": "",
       "amount": null,
@@ -575,6 +600,31 @@
       "mail_city": "MCKINNEY",
       "mail_state": "TX",
       "mail_zip": "75072-9130",
+      "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 60
+    },
+    {
+      "doc_num": "",
+      "doc_type": "Notice of Foreclosure Sale",
+      "filed": "2026-12-31",
+      "cat": "foreclosure",
+      "cat_label": "Notice of Foreclosure Sale",
+      "owner": "HARDIN DAVID B & RACHEL K",
+      "grantee": "",
+      "amount": null,
+      "legal": "Sale date: 02/02/2027 · Residential Single Family (A1)",
+      "prop_address": "3713 BUCHANAN ST",
+      "prop_city": "MCKINNEY",
+      "prop_state": "TX",
+      "prop_zip": "75071",
+      "mail_address": "3713 BUCHANAN ST",
+      "mail_city": "MCKINNEY",
+      "mail_state": "TX",
+      "mail_zip": "75071-2450",
       "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
       "flags": [
         "Pre-foreclosure",
